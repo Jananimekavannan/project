@@ -1,0 +1,126 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  background: rgb(247, 217, 255);
+
+}
+#root{
+  min-height: 100vh;
+  width: 100%;
+}
+section{
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+}
+.todo{
+  min-height: 90vh;
+  width: 100%;
+  display: flex;
+}
+.todo>.part1{
+  height: 90vh;
+  width: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.todo>.part2{
+  min-height: 90vh;
+  width: 65%;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+
+}
+.part1>form{
+  width: 85%;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 30px;
+  padding: 50px;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+}
+.todo-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.todo-container>.item{
+  width: 100%;
+  padding: 10px;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+  border-radius: 20px;
+  transition: 0.1s ;
+}
+.todo-container > .item:hover {
+  box-shadow: 0 8px 20px rgb(87, 3, 97);
+}
+.part1>form>textarea{
+  height: 150px;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+}
+.part1>form>input{
+  height: 40px;
+  width: 100%;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+}
+.part1>form>button{
+   height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: rgb(234, 148, 255);
+  border: none;
+  box-shadow: 0 0 10px rgb(87, 3, 97);
+  border:2px solid rgb(87, 3, 97);
+  background-color: rgb(191, 4, 201);
+  font-weight:bold;
+  transition: all 0.3s ease;
+}
+.part1 > form > button:active {
+  transform: scale(0.95);
+}
+.part1>form>h1{
+  font-size:40px;
+}
+.sp{
+  color: rgb(154, 0, 162);
+}
+.action>button{
+  margin:5px;
+}
+.action>button>i{
+  background-color: greenyellow;
+}
+.action>button>j{
+  color: rgb(255, 47, 47);
+}
+.item:hover {
+  background-color:rgb(191, 4, 201); 
+  transform: scale(1.02);
+}
+.finished{
+  /* background: rgb(247, 217, 255); */
+  opacity:.7;
+}
